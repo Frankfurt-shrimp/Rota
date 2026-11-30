@@ -24,7 +24,7 @@ https://github.com/user-attachments/assets/f956e675-ba0a-4541-baae-687fc1f472bd
 <p align="center"><sub>The interface in this video is in Traditional Chinese.</sub></p>
 
 <p align="center">
-  <a href="../../releases/download/v1.4.0/Rota-1.4.0.dmg"><b>Download Rota 1.4.0 (.dmg)</b></a><br>
+  <a href="../../releases/download/v1.5.0/Rota-1.5.0.dmg"><b>Download Rota 1.5.0 (.dmg)</b></a><br>
   <sub><a href="../../releases">All versions and release notes</a></sub>
 </p>
 
@@ -148,15 +148,51 @@ https://github.com/user-attachments/assets/d0ed8a3a-80de-4278-ac65-53a6f51336de
 - Choose **Reopen** and each session returns to its card and place, resumes the same conversation, and shows the tab you last looked at.
 - Only agents linked to a card are remembered. Anything that can't be reopened (for example an archived card) is skipped, and Rota tells you why; a turn still running when you quit can be sent again after the session resumes.
 
+### Fold the lanes, give the terminal the room (Lane Mode: Collapsible)
+
+- From 1.5 on, the default is **Lane Mode: Collapsible**: only the headers of the Spec, Build and You lanes stay at the top, and the terminal gets the rest.
+- Click any lane header and the lanes expand down over the terminal with their cards; click a card to switch to its terminal and the lanes fold away. Esc or a click beside them folds them too.
+- While an agent works on a card, that lane's header breathes, so you can tell even with the lanes folded.
+- Prefer the previous layout (lanes always showing cards, above the terminal)? Choose **View → Lane Mode: Classic**. See [Lane modes](#lane-modes).
+
 ## Getting started
 
 1. **Add a project**: press **+** in the sidebar and choose the project folder.
 2. **Turn on the integrations**: on first launch a **Connect Claude Code and Codex** card appears at the top of the main window. Check **I have stopped all running Codex and Claude Code tasks.**, then press **Agree and Install**. If you use Codex, also run `/hooks` in Codex once to approve. See [First-time setup](docs/setup.en.md).
-3. **Add a card**: press **New Card** (⌘N) on the board and write what the work is.
+3. **Add a card**: press **＋** in the toolbar (⌘N) and write what the work is.
 4. **Start Claude Code or Codex**: in the same form, choose Claude Code or Codex under **Spec by** and **Build by**, then **Save**. Rota opens this card's terminal, starts the Agent and links it to the card by itself.
 5. **Open more later**: right-click a card and choose **Open Spec and Build…**, pick an Agent for Spec and for Build, and they open already linked. Or choose **Open Terminal** for a plain terminal, type `claude` or `codex`, then choose **Spec** or **Build** above it.
 
 Everything after that, such as running several terminals, linking Sessions you skipped, and setting up app runs and wireless Android, is in the [guide](docs/guide.en.md).
+
+## Lane modes
+
+The middle of the Rota window has the three lanes (Spec, Build and You) at the top and the card's terminal below. **Lane mode** decides how they share the space. There are two:
+
+| | Collapsible (default) | Classic |
+|---|---|---|
+| Normally | Only the three lane headers; the terminal gets the rest | The lanes always show their cards, with the terminal below |
+| Seeing cards | Click a lane header and the lanes expand down over the terminal | Always visible |
+| Terminal size | Unchanged as the lanes expand and collapse | Drag the divider between them |
+
+### Using Collapsible Mode
+
+- **Expand**: click any lane header. Holding a dragged card (or a Session dragged from the right sidebar) over a lane header for about half a second expands them too, and they collapse again after the drop.
+- **While expanded**: the three lanes extend down with all their cards, over the terminal. The terminal can't be used then, but Claude Code and Codex keep running in it and its contents don't reflow.
+- **Switch cards**: click a card; the lanes collapse and the terminal below switches to that card's terminal.
+- **Collapse**: press Esc, click a lane header again, or click outside the lanes. That Esc only collapses the lanes; it is not sent to the terminal and doesn't interrupt the agent.
+- Clicking the card count right of a lane header refreshes that lane; it doesn't expand.
+- Until a terminal is open (for example in a new window), the lanes show their cards as in Classic Mode.
+
+### Switching modes
+
+- Choose **View → Lane Mode: Collapsible** or **Lane Mode: Classic**, or **Collapsible Mode** or **Classic Mode** in Settings → Appearance & Layout → Lanes.
+- The mode applies to every window and takes effect at once.
+
+### Breathing lane headers
+
+- While an agent works on a card in a lane, that lane's header breathes, so you can tell it is still working even with the lanes collapsed or the card scrolled out of view. This works in both modes.
+- To turn it off, go to Settings → Appearance & Layout → Motion and turn off **Breathe the stripe and the lane header while the lane's agent is working**.
 
 ## Guide
 
@@ -195,7 +231,7 @@ Everything after that, such as running several terminals, linking Sessions you s
 
 ## Updating and removing
 
-- **Update**: from 1.1.0 on, Rota checks for a new version each time it opens, downloads it in the background and installs it when you quit Rota; the board also offers **Restart Now** to update right away. You can turn automatic updates off, or use **Check for Updates…**, in Settings → Advanced & Diagnostics → Updates. If you are still on 1.0.0, download the latest `.dmg` from [Releases](../../releases/latest) once and replace Rota; your data is kept. If Rota says the integration needs an update, press **Update…** once.
+- **Update**: from 1.1.0 on, Rota checks for a new version each time it opens, downloads it in the background and installs it when you quit Rota; an **Update Downloaded** pill also appears right of the window title; open it and press **Restart Now** to update right away. You can turn automatic updates off, or use **Check for Updates…**, in Settings → Advanced & Diagnostics → Updates. If you are still on 1.0.0, download the latest `.dmg` from [Releases](../../releases/latest) once and replace Rota; your data is kept. If Rota says the integration needs an update, press **Update…** once.
 - **Remove**: uninstall the integration in **Settings → Agent Integrations** first, then delete the app. See [Uninstall](docs/uninstall.en.md).
 
 ## FAQ

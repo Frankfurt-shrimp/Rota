@@ -45,7 +45,7 @@ Send one real prompt in Claude Code or Codex. Rota completes the check when the 
 ## 5. Start using it
 
 1. Press ＋ in the sidebar to add a project and choose its folder.
-2. Press **New Card** on the board.
+2. Press **＋** in the toolbar (⌘N) to add a card.
 3. In the form, choose Claude Code or Codex under **Spec by** and **Build by**, then **Save**. Rota opens this card's terminal, starts the Agent and links it to the card by itself.
 4. Later, right-click a card and choose **Open Spec and Build…**, or **Open Terminal** for a plain terminal. When you start `claude` or `codex` yourself in a plain one, Rota asks above it whether it is this card's **Spec** or **Build**.
 

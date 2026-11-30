@@ -7,6 +7,16 @@
     <language>en</language>
     <!-- Newest item first. Add each release with appcast-item.sh after the DMG is stapled. -->
     <item>
+      <title>Rota 1.5.0</title>
+      <link>https://github.com/Frankfurt-shrimp/Rota/releases/tag/v1.5.0</link>
+      <sparkle:version>78</sparkle:version>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/Frankfurt-shrimp/Rota/releases/tag/v1.5.0</sparkle:releaseNotesLink>
+      <pubDate>Mon, 30 Nov 2026 18:52:37 +0800</pubDate>
+      <enclosure url="https://github.com/Frankfurt-shrimp/Rota/releases/download/v1.5.0/Rota-1.5.0-update.dmg" sparkle:edSignature="HAZEbg0m2mnejAGTg1JSWbUpHEyH4UCn5hdHRhpCy0yvI5+d/dAPnU6CvaulqDGkeCn1Qj20Zf50cZzQaRjKBA==" length="22734389" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Rota 1.4.0</title>
       <link>https://github.com/Frankfurt-shrimp/Rota/releases/tag/v1.4.0</link>
       <sparkle:version>75</sparkle:version>

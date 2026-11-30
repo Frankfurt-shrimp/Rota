@@ -3,6 +3,34 @@
 格式：每個版本先寫中文，再寫英文。版本號遵循 `主版本.次版本.修正版`。
 Each release lists Chinese first, then English. Versions follow `major.minor.patch`.
 
+## 1.5.0 — 河道收合、河道標題呼吸、標題旁的訊息 ｜ Collapsible lanes, breathing lane headers, notices by the title
+
+**中文**
+
+### 新功能
+
+- **收合的河道**：看板最上面那一行拿掉了，河道往上頂。新的「收合模式」（預設）平常只把三條河道的標題留在最上面，下面整塊都是終端機；點任一河道標題，河道帶著卡片往下展開，蓋在終端機上面，按 Esc 或點旁邊就收回。在收合模式下，展開和收回時終端機的大小不變。
+  - 想要原本的樣子：在「設定 → 外觀與版面 → 河道」選「經典模式」，或在「顯示方式」選單選「河道模式：經典」。
+- **河道標題會呼吸**：河道裡有卡片的 Agent 正在工作時，河道標題會跟卡片一起呼吸；那張卡片被擠到看不到的地方也看得出來。
+
+### 改進
+
+- 「新增卡片」移到工具列的 ＋（⌘N 照舊）。
+- 看板上浮出的訊息改成視窗標題右邊的一顆小膠囊，點開可以看所有訊息和它們的按鈕。
+
+**English**
+
+### New
+
+- **Collapsible lanes**: the row at the top of the board is gone, so the lanes move up. The new Collapsible Mode (the default) keeps only the three lane headers at the top and gives the rest to the terminal. Click a lane header and the lanes expand down over the terminal with their cards; press Esc or click beside them to collapse them. In Collapsible Mode the terminal keeps its size as the lanes expand and collapse.
+  - To keep the previous layout, choose Classic Mode in Settings → Appearance & Layout → Lanes, or View → Lane Mode: Classic.
+- **Breathing lane headers**: while an agent works on a card in a lane, the lane header breathes with the card, so you can tell even when that card is scrolled out of view.
+
+### Improved
+
+- New Card is now the ＋ in the toolbar (⌘N as before).
+- Notices no longer float over the board; they are a small pill right of the window title. Click it to see every notice and its buttons.
+
 ## 1.4.0 — 「開回」功能、選單列的完成光暈 ｜ Reopen, Completion Glow in the menu
 
 **中文**

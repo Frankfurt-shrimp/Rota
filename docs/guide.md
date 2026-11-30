@@ -299,7 +299,7 @@ Agent 還在工作時，Mac 不會因為閒置而睡著，Session 不會停在�
   <img src="../assets/guide/update-integrations.png" width="820" alt="主視窗上方的「整合需要更新」提示，以及列出變更內容的更新表單">
 </p>
 
-更新 Rota 之後，如果 Claude Code 或 Codex 的整合需要跟著更新，主視窗上方會出現提示。
+更新 Rota 之後，如果 Claude Code 或 Codex 的整合需要跟著更新，視窗標題右邊會出現「整合需要更新」的小膠囊，點開就能看到下面的按鈕。
 
 1. 按「更新…」，表單會列出每一項要新增或移除的內容。
 2. 按「全部更新」。Rota 會先備份設定檔，寫入失敗時會自動還原。

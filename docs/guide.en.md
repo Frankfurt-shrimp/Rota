@@ -304,7 +304,7 @@ When you don't feel like typing, talk to the input box instead. It needs your ow
   <img src="../assets/guide/update-integrations.en.png" width="820" alt="The Integrations need updating banner at the top of the main window, and the update sheet listing the changes">
 </p>
 
-After you update Rota, if the Claude Code or Codex integration needs to change too, a banner appears at the top of the main window.
+After you update Rota, if the Claude Code or Codex integration needs to change too, an **Integrations Need Updating** pill appears right of the window title; click it to see the buttons below.
 
 1. Press **Update…**. The sheet lists everything that will be added or removed.
 2. Press **Update All**. Rota backs up the settings files first and restores them if a write fails.
